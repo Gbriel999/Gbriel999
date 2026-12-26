@@ -17,8 +17,8 @@ Cyber Security graduate from Chile. I've been configuring Minecraft servers for 
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=wordpress,html,css,js,py,postgres,django,docker,pr,ps,ae&theme=dark">
-  <img src="https://skillicons.dev/icons?i=wordpress,html,css,js,py,postgres,django,docker,pr,ps,ae&theme=light" alt="WordPress, HTML, CSS, JavaScript, Python, PostgreSQL, Django, Docker, Premiere, Photoshop, After Effects">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=wordpress%2Chtml%2Ccss%2Cjs%2Cpy%2Cpostgres%2Cdjango%2Cdocker%2Cpr%2Cps%2Cae&theme=dark">
+  <img src="https://skillicons.dev/icons?i=wordpress%2Chtml%2Ccss%2Cjs%2Cpy%2Cpostgres%2Cdjango%2Cdocker%2Cpr%2Cps%2Cae&theme=light" alt="WordPress, HTML, CSS, JavaScript, Python, PostgreSQL, Django, Docker, Premiere, Photoshop, After Effects">
 </picture>
 
 ### Contact
