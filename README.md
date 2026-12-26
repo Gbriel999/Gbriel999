@@ -1,25 +1,26 @@
-<h2 align="center">Hi there 🦦</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="Gabriel Fuentes: Cyber Security and Minecraft servers" width="100%">
+</picture>
 
-- 🔭 I’m currently working on <a href="https://tienda.watones.xyz/">**Watones Network**</a>
+### About
 
-- 🌱 I’m currently learning **Cyber Security**
+Cyber Security graduate from Chile. I've been configuring Minecraft servers for 6 years.
 
-- ☁️ Configuring Minecraft servers since 6 years ago.
+### Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/shnysmoke" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="paqueadoh" height="30" width="40" /></a>
-<a href="https://discord.gg/discord.gg/watones" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="discord.gg/watones" height="30" width="40" /></a>
-</p>
+| Project | What it is |
+| :-- | :-- |
+| [**ShinyAC**](https://shinylabs.me/) | My Minecraft anticheat that catches ghost clients |
+| [**Watones Network**](https://tienda.watones.net/) | Minecraft server network and store |
 
-<h3 align="left">Languages:</h3>
+### Stack
 
-[![My Skills](https://skillicons.dev/icons?i=wordpress,html,css,js,py,postgresql,django&theme=light)](https://skillicons.dev)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=wordpress,html,css,js,py,postgres,django,docker,pr,ps,ae&theme=dark">
+  <img src="https://skillicons.dev/icons?i=wordpress,html,css,js,py,postgres,django,docker,pr,ps,ae&theme=light" alt="WordPress, HTML, CSS, JavaScript, Python, PostgreSQL, Django, Docker, Premiere, Photoshop, After Effects">
+</picture>
 
-<h3 align="left">Tools:</h3>
+### Contact
 
-[![My Skills](https://skillicons.dev/icons?i=docker,pr,ps,ae,&theme=light)](https://skillicons.dev)
-<h2 align="left">Current learning:</h3>
-
-<h3 align="left"></h3>
- 
+[Instagram](https://instagram.com/shnysmoke) · [Discord](https://discord.gg/watones)
