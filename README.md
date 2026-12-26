@@ -23,4 +23,4 @@ Cyber Security graduate from Chile. I've been configuring Minecraft servers for 
 
 ### Contact
 
-[Instagram](https://instagram.com/shnysmoke) · [Discord](https://discord.gg/watones)
+[Discord](https://discord.gg/watones)
