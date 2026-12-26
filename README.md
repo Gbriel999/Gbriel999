@@ -12,7 +12,7 @@ Cyber Security graduate from Chile. I've been configuring Minecraft servers for 
 | Project | What it is |
 | :-- | :-- |
 | [**ShinyAC**](https://shinylabs.me/) | My Minecraft anticheat that catches ghost clients |
-| [**Watones Network**](https://tienda.watones.net/) | Minecraft server network and store |
+| [**Watones Network**](https://tienda.watones.net/) | Minecraft server network |
 
 ### Stack
 
