@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Gabriel Fuentes: Cyber Security and Minecraft servers" width="100%">
-</picture>
-
 ### About
 
 Cyber Security graduate from Chile. I've been configuring Minecraft servers for 6 years.
